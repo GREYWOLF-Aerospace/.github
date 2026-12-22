@@ -1,10 +1,10 @@
-GREYWOLF-Squadron
+GREYWOLF-Aerospace squadron
 
-Experimental Aerospace R&D Group | High-Speed UAVs & Propulsion Systems
+Independent Aerospace R&D | Experimental UAV Design | RC Aircraft | Aerodynamics | Propulsion Systems | CAD & CFD 
 
 About the Squadron
 
-GREYWOLF-Squadron is an independent aerospace research and development group based in Pakistan, focused on designing, prototyping, and testing high-speed unmanned aerial vehicles (UAVs) and custom propulsion systems. From initial CAD blueprints and aerodynamic simulations to scratch-built flight prototypes and turbine hardware, we share open documentation of our engineering journey.
+GREYWOLF-Aerospace Squadron is an independent aerospace research and development group based in Pakistan, focused on designing, prototyping, and testing high-speed unmanned aerial vehicles (UAVs) and custom propulsion systems. From initial CAD blueprints and aerodynamic simulations to scratch-built flight prototypes and turbine hardware, we share open documentation of our engineering journey.
 
 Major Projects
 
